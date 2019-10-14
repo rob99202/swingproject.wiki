@@ -1,1 +1,5 @@
-![Screen Example](file:///home/rob/Pictures/Screenshot%20from%202019-10-14%2009-04-59.png)
+# Swing Project Practice/Review
+## App Frame 
+Contains the panels, buttons, and menu that controls the application. This is the primary form for the application.
+## Camera Panel
+Provides the sliders, check boxes, and radio buttons for controlling the PTZ camera.
